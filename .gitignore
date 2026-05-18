@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/SMS/obj
+/SMS/wwwroot/uploads
+/SMS.API/obj
+/SMS.Application/obj
+/SMS.Domain/obj
+/SMS.Infrastructure/obj
+/SMS.Shared/obj
+/SMS/.vs
+/.vs
